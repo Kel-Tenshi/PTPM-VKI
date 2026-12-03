@@ -14,7 +14,7 @@
 
 Вам необходимо разработать проект автоматизированного UI-тестирования, демонстрирующий применение паттерна Page Object Model. Для реализации выберите **один** из предложенных веб-проектов:
 
-1. **Simple Calculator:** [https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/](https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/)
+1. **Simple Calculator:** [https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/](https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/) - ВЫБРАЛ ЕГО.
 2. **Search Filter:** [https://www.globalsqa.com/angularJs-protractor/SearchFilter/](https://www.globalsqa.com/angularJs-protractor/SearchFilter/)
 
 Проект должен состоять из следующих логических компонентов:

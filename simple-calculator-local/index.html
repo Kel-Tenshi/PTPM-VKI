@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+    <meta charset="UTF-8">
+    <title>AngularJS Calculator (Local)</title>
+    <!-- Подключаем локальную версию AngularJS -->
+    <script src="angular.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <h1>AngularJS calculator</h1>
+    <div ng-controller="CalculatorCtrl">
+        <table>
+            <tbody>
+                <tr>
+                    <td>a =</td>
+                    <td><input ng-model="a"></td>
+                    <td>
+                        <button class="command" ng-click="inca()">+1</button>
+                        <button class="command" ng-click="deca()">-1</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>b =</td>
+                    <td><input ng-model="b"></td>
+                    <td>
+                        <button class="command" ng-click="incb()">+1</button>
+                        <button class="command" ng-click="decb()">-1</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>operation:</td>
+                    <td>
+                        <select ng-model="operation">
+                            <option value="+">+</option>
+                            <option value="-">-</option>
+                            <option value="*">*</option>
+                            <option value="/">/</option>
+                        </select>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <!-- Результат вычисления отображается здесь -->
+        <b class="result">{{ a }} {{ operation }} {{ b }} = {{ calculate() }}</b>
+    </div>
+</body>
+</html>
